@@ -22,6 +22,7 @@ AI/ML, software development, and UI/UX and graphic design. I build systems where
 
 ## Contact
 
+- Portfolio — [rewan-hany.github.io](https://rewan-hany.github.io/)
 - GitHub — [github.com/Rewan-Hany](https://github.com/Rewan-Hany)
 - LinkedIn — [rewan-hany](https://www.linkedin.com/in/rewan-hany-b4407b338)
 - Email — rewan.hani25@gmail.com
